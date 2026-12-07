@@ -1,0 +1,13 @@
+:root {
+  --success: #248a3d;
+  --danger: #d70015;
+  --warning: #946200;
+  --info: #0071a4;
+}
+
+:root.dark {
+  --success: #30d158;
+  --danger: #ff453a;
+  --warning: #ffd60a;
+  --info: #64d2ff;
+}

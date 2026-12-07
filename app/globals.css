@@ -1,18 +1,5 @@
 @import "tailwindcss";
-
-@custom-variant dark (&:where(.dark, .dark *));
-
-:root {
-  color-scheme: light;
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-:root.dark {
-  color-scheme: dark;
-  --background: #09090b;
-  --foreground: #ededed;
-}
+@import "../theme/theme.css";
 
 body {
   background: var(--background);

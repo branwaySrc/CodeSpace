@@ -1,0 +1,13 @@
+:root {
+  --accent: #007aff;
+  --accent-hover: #006ee6;
+  --accent-active: #005bbf;
+  --accent-muted: #e5f1ff;
+}
+
+:root.dark {
+  --accent: #0a84ff;
+  --accent-hover: #409cff;
+  --accent-active: #0066cc;
+  --accent-muted: #142c44;
+}
