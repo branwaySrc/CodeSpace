@@ -5,18 +5,32 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
+  /* Use for the page or app background. (bg-background) */
   --color-background: var(--background);
+  /* Use for cards, sections, and grouped content. (bg-surface) */
   --color-surface: var(--surface);
+  /* Use for raised layers such as popovers and dialogs. (bg-elevated) */
   --color-elevated: var(--elevated);
+  /* Use for primary text and icons. (text-foreground) */
   --color-foreground: var(--foreground);
+  /* Use for secondary text, captions, and helper text. (text-muted) */
   --color-muted: var(--muted);
+  /* Use for separators and subtle outlines. (border-border) */
   --color-border: var(--border);
+  /* Use for primary actions, links, and selected indicators. (text-accent, bg-accent) */
   --color-accent: var(--accent);
+  /* Use for the hover state of accent actions. (hover:bg-accent-hover) */
   --color-accent-hover: var(--accent-hover);
+  /* Use for the pressed state of accent actions. (active:bg-accent-active) */
   --color-accent-active: var(--accent-active);
+  /* Use for subtle accent backgrounds or selected items. (bg-accent-muted) */
   --color-accent-muted: var(--accent-muted);
+  /* Use for successful operations or positive status. (text-success) */
   --color-success: var(--success);
+  /* Use for errors, failures, or destructive actions. (text-danger) */
   --color-danger: var(--danger);
+  /* Use for cautions or states requiring attention. (text-warning) */
   --color-warning: var(--warning);
+  /* Use for informational notices without success or error status. (text-info) */
   --color-info: var(--info);
 }
