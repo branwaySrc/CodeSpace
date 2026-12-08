@@ -9,10 +9,10 @@ export default function Home() {
   const [lastAction, setLastAction] = useState("아직 클릭하지 않았어요.");
 
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-4xl flex-col gap-8 px-6 py-12">
+    <main className="mx-auto flex min-h-screen w-full max-w-4xl flex-col gap-8 px-6 pt-4 pb-12">
       <header className="space-y-2">
         <p className="text-sm font-medium text-accent">Minkiya / UI Playground</p>
-        <h1 className="text-3xl font-semibold tracking-tight">Clickable</h1>
+        <h2 className="text-2xl font-semibold tracking-tight">Clickable</h2>
         <p className="text-sm text-muted">
           크기, 아이콘 위치 및 클릭 동작을 확인할 수 있습니다.
         </p>
