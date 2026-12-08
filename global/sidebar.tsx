@@ -35,7 +35,7 @@ export function Sidebar() {
               <li key={id} className="shrink-0">
                 <Clickable.Button
                   icon={icon}
-                  textSize="sm"
+                  textSize="base"
                   aria-pressed={isSelected}
                   onClick={() => setSelected(id)}
                   className={
