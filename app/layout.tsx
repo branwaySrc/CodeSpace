@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Sidebar } from "@/global/sidebar";
+import { Sidebar } from "@/global/sidebar/sidebar";
+import { Search } from "@/global/sidebar/search";
 import { Footer } from "@/global/footer";
 import "./globals.css";
 
@@ -14,7 +15,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
     <html lang="en" className="dark">
       <body>
         <div className="min-h-screen md:flex md:items-start">
-          <Sidebar />
+          <Sidebar>
+            <Search />
+          </Sidebar>
           <div className="flex min-h-screen min-w-0 flex-1 flex-col">
             <div className="flex-1">{children}</div>
             <Footer />

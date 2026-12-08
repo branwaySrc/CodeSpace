@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Clickable, type ClickableIconName } from "@/ui/clickable";
 
 const menuItems = [
@@ -20,12 +20,17 @@ const menuItems = [
 
 type MenuId = (typeof menuItems)[number]["id"];
 
-export function Sidebar() {
+interface SidebarProps {
+  children?: ReactNode;
+}
+
+export function Sidebar({ children }: SidebarProps) {
   // Selection is local until the corresponding routes are defined.
   const [selected, setSelected] = useState<MenuId>("discover");
 
   return (
     <aside className="w-full shrink-0 border-b border-border bg-surface px-3 py-4 md:sticky md:top-0 md:h-dvh md:w-56 md:overflow-y-auto md:border-r md:border-b-0 md:py-6">
+      {children != null && <div className="mb-3">{children}</div>}
       <nav aria-label="서비스 메뉴">
         <ul className="flex gap-1 overflow-x-auto md:flex-col md:overflow-visible">
           {menuItems.map(({ id, label, icon }) => {
