@@ -1,6 +1,6 @@
 # CodeSpace
 
-Next.js App Router starter using TypeScript, Tailwind CSS, ESLint and pnpm.
+
 
 ## Getting started
 
@@ -19,7 +19,3 @@ pnpm typecheck
 pnpm build
 pnpm start
 ```
-
-The App Router lives in the root app/ directory. Static assets go in public/.
-The first dependency installation generates pnpm-lock.yaml; commit that file for reproducible installs.
-Do not commit secrets or local environment files.
