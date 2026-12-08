@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { Sidebar } from "@/global/sidebar/sidebar";
 import { Search } from "@/global/sidebar/search";
 import { Footer } from "@/global/footer";
-import { Title } from "@/global/title";
+import { RouteTitle } from "@/global/route-title";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           </Sidebar>
           <div className="flex min-h-screen min-w-0 flex-1 flex-col">
             <div className="flex-1">
-              <Title />
+              <RouteTitle />
               {children}
             </div>
             <Footer />

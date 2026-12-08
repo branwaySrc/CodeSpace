@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { getActiveRoute } from "@/global/bridge/route-registry";
 
-export function Title() {
+export function RouteTitle() {
   const route = getActiveRoute(usePathname());
 
   if (!route) return null;
