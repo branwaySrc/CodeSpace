@@ -29,7 +29,7 @@ export function Sidebar({ children }: SidebarProps) {
   const [selected, setSelected] = useState<MenuId>("discover");
 
   return (
-    <aside className="w-full shrink-0 border-b border-border bg-surface px-3 py-4 md:sticky md:top-0 md:h-dvh md:w-56 md:overflow-y-auto md:border-r md:border-b-0 md:py-6">
+    <aside className="w-full shrink-0 border-b border-border bg-surface px-3 py-3 md:sticky md:top-0 md:h-dvh md:w-56 md:overflow-y-auto md:border-r md:border-b-0">
       {children != null && <div className="mb-3">{children}</div>}
       <nav aria-label="서비스 메뉴">
         <ul className="flex gap-1 overflow-x-auto md:flex-col md:overflow-visible">
@@ -40,11 +40,11 @@ export function Sidebar({ children }: SidebarProps) {
               <li key={id} className="shrink-0">
                 <Clickable.Button
                   icon={icon}
-                  textSize="base"
+                  textSize="xl"
                   aria-pressed={isSelected}
                   onClick={() => setSelected(id)}
                   className={
-                    "w-full justify-start! gap-3! rounded-lg! px-3! text-left whitespace-nowrap " +
+                    "w-full justify-start! gap-3! rounded-lg! min-h-10! px-3! py-1.5! text-left whitespace-nowrap " +
                     (isSelected
                       ? "bg-accent-muted! text-accent!"
                       : "bg-transparent! hover:bg-elevated!")

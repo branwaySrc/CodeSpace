@@ -26,7 +26,7 @@ export function Search() {
         placeholder="검색"
         value={query}
         onChange={(event) => setQuery(event.target.value)}
-        className="min-w-0 flex-1 appearance-none bg-transparent py-2 text-base text-foreground outline-none placeholder:text-muted md:text-sm [&::-webkit-search-cancel-button]:hidden"
+        className="min-w-0 flex-1 appearance-none bg-transparent py-1 text-xl text-foreground outline-none placeholder:text-muted md:text-lg [&::-webkit-search-cancel-button]:hidden"
       />
       {query !== "" && (
         <button
