@@ -81,7 +81,7 @@ README.md는 사용자가 자유롭게 활용하는 프로젝트 노트입니다
 - Automatic Git Deployment: Disabled
 - GitHub Codespaces: 필요할 경우에만 실행
 
-현재 Root 디렉토리에는 app/, domain/, ui/, public/이 존재합니다.
+현재 Root 디렉토리에는 app/, domain/, ui/, theme/, global/, public/이 존재합니다.
 
 각 디렉토리의 세부적인 역할과 아키텍처는 향후 개발 과정에서 정의합니다.
 

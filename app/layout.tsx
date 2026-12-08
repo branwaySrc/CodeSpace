@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Sidebar } from "./global/sidebar";
+import { Sidebar } from "@/global/sidebar";
 import "./globals.css";
 
 export const metadata: Metadata = {
